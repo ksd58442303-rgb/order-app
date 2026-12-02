@@ -1,0 +1,43 @@
+.header {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 16px 24px;
+  border-radius: 0 0 14px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.22);
+}
+
+.brand-logo {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.18s ease;
+}
+
+.nav-btn:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.nav-btn.active {
+  background-color: #ffffff;
+  color: #2563eb;
+  border-color: #ffffff;
+}
